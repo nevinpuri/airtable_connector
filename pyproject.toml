@@ -1,0 +1,12 @@
+[project]
+name = "airtable-mcp-connector"
+version = "0.1.0"
+description = "MCP server for Airtable with mock mode support"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.18.0",
+    "pyairtable>=3.0.0",
+]
+
+[project.scripts]
+airtable-mcp = "server:main"
